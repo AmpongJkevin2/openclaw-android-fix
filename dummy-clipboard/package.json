@@ -1,0 +1,6 @@
+{
+  "name": "@mariozechner/clipboard-android-arm64",
+  "version": "1.0.0",
+  "description": "A dummy clipboard implementation for Android ARM64",
+  "main": "index.js"
+}
